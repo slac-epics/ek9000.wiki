@@ -221,6 +221,18 @@ Params:
 ----------------------------------------------------------
 ```
 
+
+## Troubleshooting
+
+### Accessing the EK9000 web interface
+
+Open up a webbrowser and navigate to ``http://your-ek9000-address/config``. 
+Assuming the default values are unchanged, login with the user and password ``webguest`` and ``1``.
+
+Click on the modbus section to look into communication information.
+For terminal/slave-related information, click on EtherCAT. 
+From that page, you can view live process information of your terminals.
+
 ## Contributing
 
 If you'd like to contribute to this project, feel free to open a pull request at any time!
