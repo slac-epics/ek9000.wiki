@@ -233,6 +233,15 @@ Click on the modbus section to look into communication information.
 For terminal/slave-related information, click on EtherCAT. 
 From that page, you can view live process information of your terminals.
 
+#### Checking the EtherCAT Slave Mappings for your terminal
+
+In the page of your EtherCAT master, if there are alternative slave mappings, you should see them listed on a per-terminal basis under "EtherCAT Slave Mappings".
+Not all terminals support configurable mappings, so not all will be listed there.
+
+Additionally, this EPICS support module may only support a specific mapping.
+The ``find_terminals.py`` tool located in ``ek9000App/src/scripts`` may aid in determining which mapping this module supports.
+If you find that your selected mapping differs from what this module expects, you can easily change the mapping using the terminal's slave mapping dropdown menu on the configuration webpage.
+
 ## Contributing
 
 If you'd like to contribute to this project, feel free to open a pull request at any time!
